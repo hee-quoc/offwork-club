@@ -727,7 +727,6 @@ function runIntro(){
   tl.add(function(){gsap.ticker.remove(render);finishIntro()});
   gsap.ticker.add(render);
   window.__ow={tl:tl,draw:render};
-  intro.addEventListener("click",function(){tl.timeScale(6)});
   setTimeout(function(){if(intro){try{tl.progress(1)}catch(e){finishIntro()}}},15000);
   render();
   var go=function(){if(started)return;started=true;size();tl.play(0)};
