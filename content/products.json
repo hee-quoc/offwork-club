@@ -1,0 +1,89 @@
+{
+  "products": [
+    {
+      "slug": "long-sleeve",
+      "status": "published",
+      "showOnHome": true,
+      "name": {
+        "en": "Long sleeve",
+        "vi": "Áo dài tay"
+      },
+      "price": {
+        "en": "Price",
+        "vi": "Giá"
+      },
+      "description": {
+        "en": "The OFFWORK kit. Pieces for the run, the after, and everything in between.",
+        "vi": "Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa."
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": "",
+      "images": [
+        "img/ls-back.jpg"
+      ]
+    },
+    {
+      "slug": "cap",
+      "status": "published",
+      "showOnHome": true,
+      "name": {
+        "en": "Cap",
+        "vi": "Nón"
+      },
+      "price": {
+        "en": "Price",
+        "vi": "Giá"
+      },
+      "description": {
+        "en": "The OFFWORK kit. Pieces for the run, the after, and everything in between.",
+        "vi": "Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa."
+      },
+      "sizes": [],
+      "colours": {
+        "en": "Brown, Black",
+        "vi": "Nâu, Đen"
+      },
+      "images": [
+        "img/cap-worn.jpg",
+        "img/cap-front.jpg",
+        "img/cap-angle.jpg",
+        "img/cap-back.jpg",
+        "img/cap-detail.jpg",
+        "img/caps-pair.jpg"
+      ]
+    },
+    {
+      "slug": "mesh-tee",
+      "status": "published",
+      "showOnHome": true,
+      "name": {
+        "en": "Mesh tee",
+        "vi": "Áo lưới"
+      },
+      "price": {
+        "en": "Price",
+        "vi": "Giá"
+      },
+      "description": {
+        "en": "The OFFWORK kit. Pieces for the run, the after, and everything in between.",
+        "vi": "Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa."
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": "",
+      "images": [
+        "img/tee-model.jpg",
+        "img/tee-flat.jpg"
+      ]
+    }
+  ]
+}

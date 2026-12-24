@@ -1,0 +1,93 @@
+{
+  "projects": [
+    {
+      "slug": "rise-and-shine",
+      "status": "published",
+      "title": "RISE & SHINE Collective",
+      "client": "ASICS Việt Nam",
+      "clientLogo": "img/logo-asics.png",
+      "agency": "Cross Over",
+      "location": "0123 Complex",
+      "date": "Oct 2026",
+      "summary": {
+        "en": "RISE & SHINE Collective is an event for ASICS Việt Nam, produced by OFFWORK with agency Cross Over at 0123 Complex in October 2026.",
+        "vi": "RISE & SHINE Collective là sự kiện của ASICS Việt Nam, do OFFWORK thực hiện cùng agency Cross Over tại 0123 Complex vào tháng 10/2026."
+      },
+      "cover": "img/m/asics-320.jpg",
+      "homeCover": "",
+      "coverLogo": "img/logo-asics-white.png",
+      "placeholder": "",
+      "gallery": [
+        "img/asics-320.jpg",
+        "img/asics-51.jpg",
+        "img/asics-264.jpg",
+        "img/asics-29.jpg",
+        "img/asics-128.jpg",
+        "img/asics-35.jpg",
+        "img/asics-297.jpg",
+        "img/asics-360.jpg",
+        "img/asics-86.jpg",
+        "img/asics-439.jpg"
+      ]
+    },
+    {
+      "slug": "milo-lam-toi-cung",
+      "status": "published",
+      "title": "MILO LÀM TỚI CÙNG",
+      "client": "MILO",
+      "clientLogo": "img/logo-milo.png",
+      "agency": "",
+      "location": "",
+      "date": "",
+      "summary": {
+        "en": "MILO LÀM TỚI CÙNG is a brand event for MILO, produced by OFFWORK with the running community.",
+        "vi": "MILO LÀM TỚI CÙNG là sự kiện thương hiệu của MILO, do OFFWORK thực hiện cùng cộng đồng chạy bộ."
+      },
+      "cover": "img/m/aerial-crowd.jpg",
+      "homeCover": "img/m/milo-booth.jpg",
+      "coverLogo": "",
+      "placeholder": {
+        "en": "Location and year",
+        "vi": "Địa điểm và năm"
+      },
+      "gallery": [
+        "img/aerial-crowd.jpg",
+        "img/milo-booth.jpg",
+        "img/group.jpg",
+        "img/street-run.jpg",
+        "img/three-run.jpg",
+        "img/back-run.jpg",
+        "img/peace-run.jpg",
+        "img/stage-dance.jpg",
+        "img/cheers.jpg",
+        "img/thumbs.jpg",
+        "img/heart.jpg",
+        "img/selfie.jpg",
+        "img/motorbike.jpg",
+        "img/runner-visor.jpg",
+        "img/bandana.jpg",
+        "img/tee-back.jpg",
+        "img/milo-sleeve.jpg",
+        "img/print-table.jpg",
+        "img/heat-gun.jpg",
+        "img/crates.jpg"
+      ]
+    },
+    {
+      "slug": "project-03",
+      "status": "soon",
+      "title": {
+        "en": "Coming soon",
+        "vi": "Sắp ra mắt"
+      }
+    },
+    {
+      "slug": "project-04",
+      "status": "soon",
+      "title": {
+        "en": "Coming soon",
+        "vi": "Sắp ra mắt"
+      }
+    }
+  ]
+}

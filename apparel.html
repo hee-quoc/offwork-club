@@ -2,6 +2,7 @@
 <html lang="en">
 <head><script>window.__skipIntro=1</script><link rel="preload" href="fonts/hel-bold.woff2" as="font" type="font/woff2" crossorigin>
 <meta charset="utf-8">
+<script>try{var _n=performance.getEntriesByType("navigation")[0],_t=_n?_n.type:"navigate";if(_t==="back_forward"||(_t==="navigate"&&document.referrer&&new URL(document.referrer).origin===location.origin))window.__skipIntro=1}catch(e){}if(window.__skipIntro)document.documentElement.classList.add("no-intro")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apparel — OFFWORK Saigon</title>
 <style>
@@ -32,7 +33,6 @@ a:hover .link-line,a:focus-visible .link-line,.link-line:hover{background-size:1
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.2em 0 .16em;margin:-.2em 0 -.16em}
 .w,.wi{text-indent:0}
 .wi{display:inline-block;will-change:transform}
-.card,#board>li,[data-reveal]{backface-visibility:hidden}
 [data-fill] .w{overflow:visible;padding:0;margin:0}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
@@ -52,6 +52,7 @@ setTimeout(function(){try{var i=document.getElementById("intro");if(i&&i.parentN
 <!-- INTRO: walker grid (dot-matrix walker -> runner), curtain lift -->
 <style>
 @font-face{font-family:"Hel";font-weight:700;font-display:swap;src:url(fonts/hel-bold.woff2) format("woff2"),url(fonts/hel-bold.otf) format("opentype")}
+.no-intro #intro{display:none}
 #intro{position:fixed;inset:0;z-index:100;background:#0203F3;will-change:transform}
 #intro canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 </style>
@@ -87,7 +88,7 @@ header.top{position:absolute;inset:0 0 auto 0;z-index:40;padding-top:var(--pad);
 }
 </style>
 <header class="top page-grid">
-  <a class="logo" href="index.html" aria-label="OFFWORK"><img src="img/logo-black.png" alt="OFFWORK" width="2400" height="261"></a>
+  <a class="logo" href="index.html" aria-label="OFFWORK"><img src="img/logo-black.png?v=2831d467" alt="OFFWORK" width="2400" height="261"></a>
   <nav aria-label="Main">
     <ul>
       <li><a href="projects.html"><span class="link-line" data-i18n="nav_projects">Projects</span></a></li>
@@ -140,19 +141,20 @@ header.top{position:absolute;inset:0 0 auto 0;z-index:40;padding-top:var(--pad);
 </style>
 <button id="mbtn" type="button" aria-expanded="false" aria-controls="menu"><span id="mlab">Menu</span><span class="bars" aria-hidden="true"></span></button>
 <div id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
-  <div class="mtop"><span><img src="img/logo-white.png" alt="OFFWORK" style="display:block;height:15px;width:auto"></span><span>Saigon, VN <span id="mclock" style="font-variant-numeric:tabular-nums">--:--</span></span></div>
+  <div class="mtop"><span><img src="img/logo-white.png?v=5ea40a27" alt="OFFWORK" style="display:block;height:15px;width:auto"></span><span>Saigon, VN <span id="mclock" style="font-variant-numeric:tabular-nums">--:--</span></span></div>
   <ul class="mlinks">
     <li><a href="index.html" style="--i:0"><small>00</small><span data-i18n="nav_home">Home</span></a></li>
     <li><a href="projects.html" style="--i:1"><small>01</small><span data-i18n="nav_projects">Projects</span></a></li>
     <li><a href="apparel.html" style="--i:2"><small>02</small><span data-i18n="nav_apparel">Apparel</span></a></li>
     <li><a href="contact.html" style="--i:3"><small>03</small><span data-i18n="nav_contact">Contact</span></a></li>
   </ul>
-  <div class="mph" aria-hidden="true"><img src="img/street-run.jpg" alt="" loading="lazy" decoding="async"><img src="img/milo-booth.jpg" alt="" loading="lazy" decoding="async"><img src="img/tee-back.jpg" alt="" loading="lazy" decoding="async"><img src="img/group.jpg" alt="" loading="lazy" decoding="async"></div>
+  <div class="mph" aria-hidden="true"><img src="img/t/street-run.jpg?v=83950e4b" alt="" loading="lazy" decoding="async"><img src="img/t/milo-booth.jpg?v=7dbfbf2a" alt="" loading="lazy" decoding="async"><img src="img/t/tee-back.jpg?v=4dc71559" alt="" loading="lazy" decoding="async"><img src="img/t/group.jpg?v=86999c8a" alt="" loading="lazy" decoding="async"></div>
   <div class="mfoot">
     <ul><li><a class="link-line" href="https://www.instagram.com/offworkrunclub.saigon/" target="_blank" rel="noreferrer">Instagram</a></li><li><a class="link-line" href="https://www.tiktok.com/@offworkrunclub.saigon?lang=vi-VN" target="_blank" rel="noreferrer">TikTok</a></li></ul>
     <div class="mlang" role="group" aria-label="Language"><button id="mEN" aria-pressed="true">EN</button> / <button id="mVI" aria-pressed="false">VI</button></div>
   </div>
 </div>
+<script id="cms-data">window.OW_TEXT={"en":{"project.rise-and-shine.title":"RISE & SHINE Collective","project.rise-and-shine.client":"ASICS Việt Nam","project.rise-and-shine.location":"0123 Complex","project.rise-and-shine.date":"Oct 2026","project.rise-and-shine.summary":"RISE & SHINE Collective is an event for ASICS Việt Nam, produced by OFFWORK with agency Cross Over at 0123 Complex in October 2026.","project.rise-and-shine.agency":"Cross Over","project.rise-and-shine.agencyLine":"Agency: Cross Over","project.rise-and-shine.where":"0123 Complex, Oct 2026","project.milo-lam-toi-cung.title":"MILO LÀM TỚI CÙNG","project.milo-lam-toi-cung.client":"MILO","project.milo-lam-toi-cung.summary":"MILO LÀM TỚI CÙNG is a brand event for MILO, produced by OFFWORK with the running community.","project.milo-lam-toi-cung.placeholder":"Location and year","project.milo-lam-toi-cung.where":"","project.project-03.title":"Coming soon","project.project-03.where":"","project.project-04.title":"Coming soon","project.project-04.where":"","product.long-sleeve.name":"Long sleeve","product.long-sleeve.price":"Price","product.long-sleeve.description":"The OFFWORK kit. Pieces for the run, the after, and everything in between.","product.cap.name":"Cap","product.cap.price":"Price","product.cap.description":"The OFFWORK kit. Pieces for the run, the after, and everything in between.","product.cap.colours":"Brown, Black","product.mesh-tee.name":"Mesh tee","product.mesh-tee.price":"Price","product.mesh-tee.description":"The OFFWORK kit. Pieces for the run, the after, and everything in between."},"vi":{"project.rise-and-shine.title":"RISE & SHINE Collective","project.rise-and-shine.client":"ASICS Việt Nam","project.rise-and-shine.location":"0123 Complex","project.rise-and-shine.date":"Oct 2026","project.rise-and-shine.summary":"RISE & SHINE Collective là sự kiện của ASICS Việt Nam, do OFFWORK thực hiện cùng agency Cross Over tại 0123 Complex vào tháng 10/2026.","project.rise-and-shine.agency":"Cross Over","project.rise-and-shine.agencyLine":"Agency: Cross Over","project.rise-and-shine.where":"0123 Complex, Oct 2026","project.milo-lam-toi-cung.title":"MILO LÀM TỚI CÙNG","project.milo-lam-toi-cung.client":"MILO","project.milo-lam-toi-cung.summary":"MILO LÀM TỚI CÙNG là sự kiện thương hiệu của MILO, do OFFWORK thực hiện cùng cộng đồng chạy bộ.","project.milo-lam-toi-cung.placeholder":"Địa điểm và năm","project.milo-lam-toi-cung.where":"","project.project-03.title":"Sắp ra mắt","project.project-03.where":"","project.project-04.title":"Sắp ra mắt","project.project-04.where":"","product.long-sleeve.name":"Áo dài tay","product.long-sleeve.price":"Giá","product.long-sleeve.description":"Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa.","product.cap.name":"Nón","product.cap.price":"Giá","product.cap.description":"Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa.","product.cap.colours":"Nâu, Đen","product.mesh-tee.name":"Áo lưới","product.mesh-tee.price":"Giá","product.mesh-tee.description":"Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa."}};</script>
 <style>
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:6em var(--pad)}
 .hero .display{text-indent:25%;font-size:clamp(2rem,1.225rem + 3.305vw,5.25rem);line-height:1.08;letter-spacing:-.03em;text-wrap:pretty;max-width:100%}
@@ -319,12 +321,14 @@ html:not(.js-m) .card:hover .quick,html:not(.js-m) .card:focus-within .quick{opa
 <div class="ap-bar page-grid"><p class="sec-label"><b>(02)</b><span data-i18n="new_arr">New arrivals</span><span class="km" data-km="0">KM 0.0</span></p></div>
 <section class="ap-grid page-grid" aria-label="Products" data-sec>
   <div class="pgrid">
-<article class="card" data-href="product.html?p=1"><div class="img has"><div class="ph" style="background:url(img/ls-back.jpg) center/cover"><span>Photo</span></div><a class="quick" href="product.html?p=1"><span data-i18n="view">View</span><span>→</span></a></div><div class="info"><a href="product.html?p=1" data-i18n="p1n">Long sleeve</a><span class="muted" data-i18n="price">Price</span></div></article>
-<article class="card" data-href="product.html?p=2"><div class="img has"><div class="ph" style="background:url(img/cap-worn.jpg) center/cover"><span>Photo</span></div><a class="quick" href="product.html?p=2"><span data-i18n="view">View</span><span>→</span></a></div><div class="info"><a href="product.html?p=2" data-i18n="p2n">Cap</a><span class="muted" data-i18n="price">Price</span></div></article>
-<article class="card" data-href="product.html?p=3"><div class="img has"><div class="ph" style="background:url(img/tee-model.jpg) center/cover"><span>Photo</span></div><a class="quick" href="product.html?p=3"><span data-i18n="view">View</span><span>→</span></a></div><div class="info"><a href="product.html?p=3" data-i18n="p3n">Mesh tee</a><span class="muted" data-i18n="price">Price</span></div></article>
+<!--cms:products-->
+<article class="card" data-slug="long-sleeve" data-href="product.html?p=long-sleeve"><div class="img has"><div class="ph" style="background:url(img/ls-back.jpg?v=e1be34aa) center/cover"><span>Photo</span></div><a class="quick" href="product.html?p=long-sleeve"><span data-i18n="view">View</span><span>→</span></a></div><div class="info"><a href="product.html?p=long-sleeve" data-i18n="product.long-sleeve.name">Long sleeve</a><span class="muted" data-i18n="product.long-sleeve.price">Price</span></div></article>
+<article class="card" data-slug="cap" data-href="product.html?p=cap"><div class="img has"><div class="ph" style="background:url(img/cap-worn.jpg?v=e94aab18) center/cover"><span>Photo</span></div><a class="quick" href="product.html?p=cap"><span data-i18n="view">View</span><span>→</span></a></div><div class="info"><a href="product.html?p=cap" data-i18n="product.cap.name">Cap</a><span class="muted" data-i18n="product.cap.price">Price</span></div></article>
+<article class="card" data-slug="mesh-tee" data-href="product.html?p=mesh-tee"><div class="img has"><div class="ph" style="background:url(img/tee-model.jpg?v=a86bc70e) center/cover"><span>Photo</span></div><a class="quick" href="product.html?p=mesh-tee"><span data-i18n="view">View</span><span>→</span></a></div><div class="info"><a href="product.html?p=mesh-tee" data-i18n="product.mesh-tee.name">Mesh tee</a><span class="muted" data-i18n="product.mesh-tee.price">Price</span></div></article>
+<!--/cms-->
   </div>
 </section>
-<section class="ap-banner page-grid" aria-hidden="true"><div class="bn" style="background-image:url(img/night-run.jpg)"></div></section>
+<section class="ap-banner page-grid" aria-hidden="true"><div class="bn" style="background-image:url(img/night-run.jpg?v=906ef216)"></div></section>
 <p class="ap-more"><a class="btn" href="contact.html" data-i18n="ap_cta">Get in touch</a></p>
 <script>document.querySelectorAll('.pgrid .card[data-href]').forEach(function(c){c.style.cursor='pointer';c.addEventListener('click',function(e){if(e.target.closest('a'))return;location.href=c.getAttribute('data-href')})});</script>
 </main>
@@ -360,7 +364,7 @@ footer .base{display:flex;justify-content:space-between;margin-top:var(--pad)}
   </div>
   <div class="asc" id="asc"><canvas id="ascCv" aria-hidden="true"></canvas><p class="ascHint" data-i18n="asc_hint">Move your cursor</p></div>
   <div class="big">
-    <div class="word" id="word"><img src="img/logo-white.png" alt="OFFWORK" width="2400" height="261"></div>
+    <div class="word" id="word"><img src="img/logo-white.png?v=5ea40a27" alt="OFFWORK" width="2400" height="261"></div>
     <div class="base"><p>© 2026 OFFWORK®</p><p id="finish" data-i18n="finish">10.0 km. Finish.</p></div>
   </div>
 </footer>
@@ -377,7 +381,7 @@ var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 var html=document.documentElement;
 var G=!!(window.gsap&&window.ScrollTrigger)&&!reduce, M=(window.Motion&&!reduce)?window.Motion:null, lenis=null;
 var MUTED="#cfcfca",INK="#0a0a0a",trigs=[],built=false;
-if(G){gsap.registerPlugin(ScrollTrigger);gsap.ticker.lagSmoothing(500,33);gsap.config({force3D:true})}
+if(G){gsap.registerPlugin(ScrollTrigger);gsap.ticker.lagSmoothing(500,33)}
 if(G&&window.Lenis){
   lenis=new Lenis({duration:1.25,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))},smoothWheel:true,wheelMultiplier:.95});
   lenis.on("scroll",ScrollTrigger.update);
@@ -420,21 +424,22 @@ function buildScroll(){
 
 /* ---------- i18n ---------- */
 var T={
- en:{asc_hint:"Move your cursor",ap_note:"The OFFWORK kit. Pieces for the run, the after, and everything in between.",enq:"Enquire",pj_over:"Overview",pj1d:"RISE & SHINE Collective is an event for ASICS Việt Nam, produced by OFFWORK with agency Cross Over at 0123 Complex in October 2026.",pj2d:"MILO LÀM TỚI CÙNG is a brand event for MILO, produced by OFFWORK with the running community.",p1n:"Long sleeve",p2n:"Cap",p3n:"Mesh tee",colour:"Colour",col_val:"Brown, Black",pj_client:"Client",pj_agency:"Agency",pj_loc:"Location",pj_date:"Date",pj_next:"Next project",pj_all:"All projects",new_arr:"New arrivals",size:"Size",back_ap:"Back to apparel",more:"More kit",ap_cta_h:"Kit for your crew or event?",ap_cta:"Get in touch",lbl_contact:"Contact",ct_h:"Say hi. Run with us.",ct_note:"Brand events, collaborations, or just joining a run: write to us.",ct1:"Brand events and collaborations",ct1s:"Events, activations, partnerships.",ct2:"Join the run",ct2s:"Come run with the community.",ct3:"Apparel and everything else",ct3s:"Kit, press, the rest.",ct_dm:"Instagram",ct_mail:"Email",ct_loc:"Location",ct_time:"Local time",f_name:"Your name",f_topic:"Topic",f_msg:"Message",f_send:"Send email",f_t1:"Brand event / collaboration",f_t2:"Join the run",f_t3:"Apparel",f_t4:"Something else",ct_form_h:"Or write to us here.",nav_home:"Home",menu:"Menu",close:"Close",nav_projects:"Projects",nav_about:"About",nav_apparel:"Apparel",nav_contact:"Contact",
+ en:{asc_hint:"Move your cursor",enq:"Enquire",pj_over:"Overview",colour:"Colour",pj_client:"Client",pj_agency:"Agency",pj_loc:"Location",pj_date:"Date",pj_next:"Next project",pj_all:"All projects",new_arr:"New arrivals",size:"Size",back_ap:"Back to apparel",more:"More kit",ap_cta_h:"Kit for your crew or event?",ap_cta:"Get in touch",lbl_contact:"Contact",ct_h:"Say hi. Run with us.",ct_note:"Brand events, collaborations, or just joining a run: write to us.",ct1:"Brand events and collaborations",ct1s:"Events, activations, partnerships.",ct2:"Join the run",ct2s:"Come run with the community.",ct3:"Apparel and everything else",ct3s:"Kit, press, the rest.",ct_dm:"Instagram",ct_mail:"Email",ct_loc:"Location",ct_time:"Local time",f_name:"Your name",f_topic:"Topic",f_msg:"Message",f_send:"Send email",f_t1:"Brand event / collaboration",f_t2:"Join the run",f_t3:"Apparel",f_t4:"Something else",ct_form_h:"Or write to us here.",nav_home:"Home",menu:"Menu",close:"Close",nav_projects:"Projects",nav_about:"About",nav_apparel:"Apparel",nav_contact:"Contact",
   hero:"OFFWORK is a Saigon-based running and lifestyle community where movement brings people together. Running is just the reason; connection is what keeps us going.",hero_foot:"Run club + brand events, Saigon",scroll:"Scroll",
   lbl_about:"About",about_txt:"A run club first. Then brand events, activations and apparel, all from Saigon.",about_cta:"About us",
-  lbl_projects:"Projects",proj_note:"Events, activations and brand collaborations.",agency:"Agency: Cross Over",place_year:"Location and year",soon:"Coming soon",proj_cta:"All projects",
+  lbl_projects:"Projects",proj_note:"Events, activations and brand collaborations.",soon:"Coming soon",proj_cta:"All projects",
   lbl_apparel:"Apparel",apparel_h:"Kit for the run, and the after.",view:"View",prod:"Product name",price:"Price",shop:"Shop now",
   lbl_clients:"Clients / Partners",ft_tag:"Run it off. Stay for the people.",ft_menu:"Menu",ft_social:"Follow",ft_contact:"Contact",finish:"10.0 km. Finish.",
   off_left:"{t} to clock-out",off_now:"Off work. Time to run.",ph:["Warm-up","Steady","Push","Finish"]},
- vi:{asc_hint:"Di chuột vào đây",ap_note:"Bộ đồ OFFWORK. Cho buổi chạy, buổi sau đó và mọi lúc ở giữa.",enq:"Hỏi mua",pj_over:"Tổng quan",pj1d:"RISE & SHINE Collective là sự kiện của ASICS Việt Nam, do OFFWORK thực hiện cùng agency Cross Over tại 0123 Complex vào tháng 10/2026.",pj2d:"MILO LÀM TỚI CÙNG là sự kiện thương hiệu của MILO, do OFFWORK thực hiện cùng cộng đồng chạy bộ.",p1n:"Áo dài tay",p2n:"Nón",p3n:"Áo lưới",colour:"Màu",col_val:"Nâu, Đen",pj_client:"Khách hàng",pj_agency:"Agency",pj_loc:"Địa điểm",pj_date:"Thời gian",pj_next:"Dự án tiếp theo",pj_all:"Tất cả dự án",new_arr:"Hàng mới",size:"Kích cỡ",back_ap:"Về trang trang phục",more:"Thêm đồ",ap_cta_h:"Cần đồ cho đội hoặc sự kiện của bạn?",ap_cta:"Liên hệ",lbl_contact:"Liên hệ",ct_h:"Chào nhau một tiếng. Chạy cùng chúng mình.",ct_note:"Sự kiện thương hiệu, hợp tác, hay chỉ muốn tham gia chạy: cứ nhắn cho chúng mình.",ct1:"Sự kiện thương hiệu và hợp tác",ct1s:"Sự kiện, activation, đối tác.",ct2:"Tham gia chạy cùng",ct2s:"Đến chạy cùng cộng đồng.",ct3:"Trang phục và những việc khác",ct3s:"Đồ, báo chí, và mọi thứ còn lại.",ct_dm:"Instagram",ct_mail:"Email",ct_loc:"Địa điểm",ct_time:"Giờ địa phương",f_name:"Tên của bạn",f_topic:"Chủ đề",f_msg:"Nội dung",f_send:"Gửi email",f_t1:"Sự kiện / hợp tác thương hiệu",f_t2:"Tham gia chạy",f_t3:"Trang phục",f_t4:"Việc khác",ct_form_h:"Hoặc viết cho chúng mình tại đây.",nav_home:"Trang chủ",menu:"Menu",close:"Đóng",nav_projects:"Dự án",nav_about:"Giới thiệu",nav_apparel:"Trang phục",nav_contact:"Liên hệ",
+ vi:{asc_hint:"Di chuột vào đây",enq:"Hỏi mua",pj_over:"Tổng quan",colour:"Màu",pj_client:"Khách hàng",pj_agency:"Agency",pj_loc:"Địa điểm",pj_date:"Thời gian",pj_next:"Dự án tiếp theo",pj_all:"Tất cả dự án",new_arr:"Hàng mới",size:"Kích cỡ",back_ap:"Về trang trang phục",more:"Thêm đồ",ap_cta_h:"Cần đồ cho đội hoặc sự kiện của bạn?",ap_cta:"Liên hệ",lbl_contact:"Liên hệ",ct_h:"Chào nhau một tiếng. Chạy cùng chúng mình.",ct_note:"Sự kiện thương hiệu, hợp tác, hay chỉ muốn tham gia chạy: cứ nhắn cho chúng mình.",ct1:"Sự kiện thương hiệu và hợp tác",ct1s:"Sự kiện, activation, đối tác.",ct2:"Tham gia chạy cùng",ct2s:"Đến chạy cùng cộng đồng.",ct3:"Trang phục và những việc khác",ct3s:"Đồ, báo chí, và mọi thứ còn lại.",ct_dm:"Instagram",ct_mail:"Email",ct_loc:"Địa điểm",ct_time:"Giờ địa phương",f_name:"Tên của bạn",f_topic:"Chủ đề",f_msg:"Nội dung",f_send:"Gửi email",f_t1:"Sự kiện / hợp tác thương hiệu",f_t2:"Tham gia chạy",f_t3:"Trang phục",f_t4:"Việc khác",ct_form_h:"Hoặc viết cho chúng mình tại đây.",nav_home:"Trang chủ",menu:"Menu",close:"Đóng",nav_projects:"Dự án",nav_about:"Giới thiệu",nav_apparel:"Trang phục",nav_contact:"Liên hệ",
   hero:"OFFWORK là cộng đồng chạy bộ và lifestyle tại Sài Gòn, nơi chuyển động kết nối mọi người. Chạy chỉ là lý do; kết nối mới là điều giữ chúng ta ở lại.",hero_foot:"Run club + sự kiện thương hiệu, Sài Gòn",scroll:"Cuộn",
   lbl_about:"Giới thiệu",about_txt:"Trước hết là một run club. Sau đó là sự kiện thương hiệu, activation và trang phục, tất cả từ Sài Gòn.",about_cta:"Về chúng tôi",
-  lbl_projects:"Dự án",proj_note:"Sự kiện, activation và hợp tác thương hiệu.",agency:"Agency: Cross Over",place_year:"Địa điểm và năm",soon:"Sắp ra mắt",proj_cta:"Tất cả dự án",
+  lbl_projects:"Dự án",proj_note:"Sự kiện, activation và hợp tác thương hiệu.",soon:"Sắp ra mắt",proj_cta:"Tất cả dự án",
   lbl_apparel:"Trang phục",apparel_h:"Đồ cho buổi chạy, và cả buổi sau đó.",view:"Xem",prod:"Tên sản phẩm",price:"Giá",shop:"Mua ngay",
   lbl_clients:"Khách hàng / Đối tác",ft_tag:"Chạy cho hết mệt. Ở lại vì mọi người.",ft_menu:"Menu",ft_social:"Theo dõi",ft_contact:"Liên hệ",finish:"10.0 km. Về đích.",
   off_left:"Còn {t} nữa là tan làm",off_now:"Tan làm rồi. Chạy thôi.",ph:["Khởi động","Đều chân","Tăng tốc","Về đích"]}
 };
+if(window.OW_TEXT)["en","vi"].forEach(function(l){Object.assign(T[l],window.OW_TEXT[l])});   /* text from content/*.json */
 var lang="en";
 try{var sv=localStorage.getItem("ow-lang");if(sv==="vi"||sv==="en")lang=sv}catch(e){}
 function setLang(l){
@@ -550,15 +555,15 @@ function runIntro(){
   var cv=$("#inCv"),P={f:8},last=-1,started=false;
   var Walker=(function(){
   const W=720, H=900, FPS=24, FRAMES=240;               // 10 s loop
-  const COLS=23, ROWS=48, CELL=13.333;                  // dot grid
-  const X0=215, Y0=771-ROWS*CELL;                       // grid origin (px)
-  const PIVOT=[360,425.5];                              // group scale pivot
+  const COLS=45, ROWS=60, CELL=10.667;                  // dot grid
+  const X0=(720-COLS*CELL)/2, Y0=771-ROWS*CELL;                       // grid origin (px)
+  const PIVOT=[360,451];                              // group scale pivot
   const C={ bg:"#0203F3", dot:"#39FF14", grid:"rgba(70,255,40,.8)",
             line:"rgb(126,113,199)", mark:"#925AFF", text:"#F0F0E8" };
   const GLYPH='mix';   // mix | dot | ramp | hash | binary | code | offwork
   const SEQ=['ramp','binary','offwork','hash','code'], SEG=34;     // styles sweep top-to-bottom, one every ~1.4 s
-  const RAMP='.:-=+*#%@@', CODE='{}[]<>/\\|=+*;:', GLYPH_FONT='700 18px Hel, "Helvetica Neue", Helvetica, Arial, sans-serif';
-  const DOT_R=6.1, MARK=20, LINE_W=1.4;
+  const RAMP='.:-=+*#%@@', CODE='{}[]<>/\\|=+*;:', GLYPH_FONT='700 11.5px Hel, "Helvetica Neue", Helvetica, Arial, sans-serif';
+  const DOT_R=4.8, MARK=20, LINE_W=1.4;
   const FONT='700 44px Hel, "Helvetica Neue", Helvetica, Arial, sans-serif', TXT_KX=1, MAN_KX=1, CAP=31.7;
   // timeline (frames @24fps)
   const INTRO_START=10;
@@ -568,103 +573,38 @@ function runIntro(){
   const LABEL_HOLD=12;                                            // counter ticks every 0.5 s
   
   /* ============================================================
-     PROCEDURAL WALKER  (skeleton -> IK legs -> raster -> dot grid)
+     RUNNER  (one person, walk -> run, baked to the dot grid)
      ============================================================ */
-  const G={hx:10.545, thigh:11.3, shin:11.1, ankleH:2.0, F:7.243, B:8.165, duty:.5,
-           torso:15.2, lean:.088, ph:0, armA:.46, head:3.3, neckUp:5.4, uArm:6.4, fArm:5.8, toe:4.97, ef0:.55};
   const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
-  const RUN={hx:10.2, F:6.5, B:7.5, duty:.38, lean:.17, armA:.66, ef0:1.5, toe:4.2,
-            hipBase:22.0, bob:1.3, bobOff:.19, heel:4.0, swA:4.2, swB:4.0, efGain:.1};
-  Object.assign(G,{hipBase:22.9, bob:.6, bobOff:0, heel:2.2, swA:2.5, swB:2.0, efGain:.28});
-  const Q={...G}, lerp=(a,b,t)=>a+(b-a)*t;
-  function blend(r){for(const k in G)Q[k]=(k in RUN)?lerp(G[k],RUN[k],r):G[k]}
-  function leg(u){                       // ankle target for a leg at cycle phase u
-    let x,lift,pitch;
-    if(u<Q.duty){ const w=u/Q.duty;
-      x=Q.F+(-Q.B-Q.F)*w;
-      const hr=sm((w-.72)/.28);
-      lift=hr*Q.heel; pitch=-hr*.62+(w<.08?.22*(1-w/.08):0);
-    }else{ const w=(u-Q.duty)/(1-Q.duty), e=sm(w);
-      x=-Q.B+(Q.F+Q.B)*e;
-      lift=Q.swB*(1-e)+Q.swA*Math.pow(Math.sin(Math.PI*w),1.3);
-      pitch=-.62+.84*e;
-    }
-    return {x:x, y:Q.ankleH+lift, pitch};
+  const lerp=(a,b,t)=>a+(b-a)*t;
+  /* one runner, start to finish. Head, shirt, arms and stride come from the reference clip;
+     the walk is the same body on a walking gait, morphing pose by pose into the run.
+     Two poses per frame: WALK loops, MORPH plays once from T0 to T1, RUN loops. */
+  const WALK=[];
+  const MORPH=[];
+  const RUNNER=[];
+  const T0=70, T1=114, W0=0.49714;
+  const sets=[WALK,MORPH,RUNNER], cache=[[],[],[]];
+  const wAt=f=>sm((f-T0)/(T1-T0));                     // 0 walk .. 1 run
+  function decode(k,i){
+    if(cache[k][i])return cache[k][i];
+    const bin=atob(sets[k][i]);let cells=[];
+    for(let n=0;n<COLS*ROWS;n++) if((bin.charCodeAt(n>>3)>>(7-(n&7)))&1) cells.push([COLS-1-(n%COLS),(n/COLS)|0]);
+    const lit=new Set(cells.map(c=>c[0]+c[1]*COLS));
+    cells.forEach(function(c){let nb=0;for(let dj=-1;dj<=1;dj++)for(let di=-1;di<=1;di++)if((di||dj)&&lit.has(c[0]+di+(c[1]+dj)*COLS))nb++;c[2]=nb});
+    return cache[k][i]={cells:cells.filter(c=>c[2]>1),l:BOX.l,r:BOX.r,t:BOX.t};
   }
-  function ik(hip,ank){                  // 2-bone IK, knee bends forward (+x)
-    let dx=ank.x-hip.x, dy=ank.y-hip.y, d=Math.hypot(dx,dy);
-    const R=Q.thigh+Q.shin-.02; if(d>R){dx*=R/d;dy*=R/d;d=R}
-    const a=(Q.thigh*Q.thigh-Q.shin*Q.shin+d*d)/(2*d), h=Math.sqrt(Math.max(0,Q.thigh*Q.thigh-a*a));
-    const ux=dx/d, uy=dy/d;
-    return {x:hip.x+ux*a-uy*h, y:hip.y+uy*a+ux*h, ax:hip.x+dx, ay:hip.y+dy};
+  const BOX={l:1,r:44,t:3};
+  function poseFor(f){
+    const h=Math.floor(f*2+1e-6), mod=(a,n)=>((a%n)+n)%n;
+    if(h<T0*2)return decode(0,mod(Math.round(W0*WALK.length)+h-T0*2,WALK.length));
+    if(h<T1*2)return decode(1,h-T0*2);
+    return decode(2,mod(h-T1*2,RUNNER.length));
   }
-  let _rc=null;
-  function walkerPose(U,rr){
-    blend(rr); const u=((U%1)+1)%1;                     // half-cycle repeats
-    const S=6; if(!_rc){_rc=document.createElement('canvas');_rc.width=COLS*S;_rc.height=ROWS*S}
-    const g=_rc.getContext('2d',{willReadFrequently:true});
-    g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,_rc.width,_rc.height);
-    g.setTransform(S,0,0,-S,0,ROWS*S);                 // y-up, cell units
-    g.fillStyle='#fff'; g.strokeStyle='#fff'; g.lineCap='round'; g.lineJoin='round';
-    const disc=(x,y,r)=>{g.beginPath();g.arc(x,y,r,0,7);g.fill()};
-    const cap=(a,b,r1,r2)=>{                           // tapered capsule
-      disc(a.x,a.y,r1);disc(b.x,b.y,r2);
-      const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,nx=-dy/d,ny=dx/d;
-      g.beginPath();g.moveTo(a.x+nx*r1,a.y+ny*r1);g.lineTo(b.x+nx*r2,b.y+ny*r2);
-      g.lineTo(b.x-nx*r2,b.y-ny*r2);g.lineTo(a.x-nx*r1,a.y-ny*r1);g.closePath();g.fill();
-    };
-    const hip={x:Q.hx, y:Q.hipBase-Q.bob*Math.cos(4*Math.PI*(u-Q.bobOff))};
-    // legs (leg B runs half a cycle later)
-    for(const o of [0,.5]){
-      const L=leg((u+o)%1), kn=ik(hip,{x:Q.hx+L.x,y:L.y}), ank={x:kn.ax,y:kn.ay};
-      cap(hip,kn,2.4,1.75); cap(kn,ank,1.7,1.25);
-      const c=Math.cos(L.pitch), s=Math.sin(L.pitch);
-      const heel={x:ank.x-1.4*c-1.4*s*-1, y:ank.y-1.4*s*1-1.5*c+0}, toe={x:ank.x+Q.toe*c+1.5*s, y:ank.y+Q.toe*s-1.5*c};
-      cap({x:ank.x-1.2*c+1.5*s,y:ank.y-1.2*s-1.5*c},toe,1.1,1.0);
-    }
-    // torso, neck, head
-    const sh={x:hip.x+Q.torso*Math.sin(Q.lean), y:hip.y+Q.torso*Math.cos(Q.lean)};
-    const n={x:Math.cos(Q.lean),y:-Math.sin(Q.lean)};
-    g.beginPath();
-    g.moveTo(hip.x+n.x*2.4,hip.y+n.y*2.4);g.lineTo(sh.x+n.x*3.6,sh.y+n.y*3.6);
-    g.lineTo(sh.x-n.x*3.6,sh.y-n.y*3.6);g.lineTo(hip.x-n.x*2.4,hip.y-n.y*2.4);g.closePath();g.fill();
-    disc(hip.x,hip.y,2.6); disc(sh.x,sh.y,3.4);
-    const hd={x:sh.x+.6,y:sh.y+Q.neckUp+.8};
-    cap(sh,hd,1.2,1.2); disc(hd.x,hd.y,Q.head);
-    // arms (counter-swing to the same-side leg)
-    for(const o of [0,.5]){
-      const th=-Q.armA*Math.cos(2*Math.PI*(u+o)), ef=Q.ef0+Q.efGain*Math.max(0,th/Q.armA);
-      const el={x:sh.x+Q.uArm*Math.sin(th), y:sh.y-.4-Q.uArm*Math.cos(th)};
-      const wr={x:el.x+Q.fArm*Math.sin(th+ef), y:el.y-Q.fArm*Math.cos(th+ef)};
-      cap({x:sh.x,y:sh.y-.4},el,1.3,1.1); cap(el,wr,1.1,.95); disc(wr.x,wr.y,1.15);
-    }
-    // sample to dots: a cell is lit when >=50 % covered
-    const px=g.getImageData(0,0,_rc.width,_rc.height).data, cells=[];
-    let l=COLS,r=0,t=ROWS;
-    for(let j=0;j<ROWS;j++)for(let i=0;i<COLS;i++){
-      let a=0;for(let y=0;y<S;y++)for(let x=0;x<S;x++)a+=px[((j*S+y)*_rc.width+i*S+x)*4+3];
-      if(a/(S*S*255)>=.5){cells.push([i,j]);l=Math.min(l,i);r=Math.max(r,i+1);t=Math.min(t,j)}
-    }
-    const lit=new Set(cells.map(c=>c[0]+','+c[1]));
-    for(const c of cells){let nb=0;for(let dj=-1;dj<=1;dj++)for(let di=-1;di<=1;di++)if((di||dj)&&lit.has((c[0]+di)+','+(c[1]+dj)))nb++;c[2]=nb}
-    return {cells,l,r,t};
-  }
-  /* walk -> run: r blends the gait, phase advances faster as r rises */
-  const RUN_START=96, RUN_LEN=36, STEP_W=1/12, STEP_R=1/8;
-  const rAt=f=>sm((f-RUN_START)/RUN_LEN);
   /* counter: distance covered, 0 -> 100. Walking is slow, running is fast, 100 lands at f230 */
-  const SPEED_W=1, SPEED_R=2.4, END_F=230, _D=[0];
-  for(let f=1;f<FRAMES;f++)_D[f]=_D[f-1]+(f>=POSE_PHASE0?lerp(SPEED_W,SPEED_R,rAt(f)):0);
+  const SPEED_W=1, SPEED_R=3, END_F=230, _D=[0];
+  for(let f=1;f<FRAMES;f++)_D[f]=_D[f-1]+(f>=POSE_PHASE0?lerp(SPEED_W,SPEED_R,wAt(f)):0);
   const progressAt=f=>Math.round(100*Math.min(1,_D[f]/_D[END_F]));
-  const _U=[]; function phaseAt(n){
-    if(n<=0) return (n-4)/12+G.ph;
-    if(_U[n]===undefined) _U[n]=phaseAt(n-1)+lerp(STEP_W,STEP_R,rAt(POSE_PHASE0+POSE_HOLD*n));
-    return _U[n];
-  }
-  const _P={}; function poseFor(f){
-    const n=Math.floor((f-POSE_PHASE0)/POSE_HOLD);
-    return _P[n]||(_P[n]=walkerPose(phaseAt(n),rAt(POSE_PHASE0+POSE_HOLD*n)));
-  }
   
   /* ============================================================
      FRAME RENDERER  (pure function of the frame number)
@@ -682,9 +622,9 @@ function runIntro(){
     ctx.fillText(txt,0,CAP/2);ctx.restore();
   }
   function renderFrame(f){
-    f=((f%FRAMES)+FRAMES)%FRAMES;
+    f=((f%FRAMES)+FRAMES)%FRAMES;const pose=poseFor(f);f=Math.floor(f);
     ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle=C.bg;ctx.fillRect(0,0,cv.width,cv.height);ctx.setTransform(VW.dpr*VW.k,0,0,VW.dpr*VW.k,VW.dpr*VW.ox,VW.dpr*VW.oy);
-    const s=scaleAt(f), pose=poseFor(f);
+    const s=scaleAt(f);
     const [px,py]=PIVOT, T=(x,y)=>[px+s*(x-px), py+s*(y-py)+(f===10||f===11?10:0)];
     let L,R,Tp,B;                                         // box in screen px (pre-scale)
     if(s===0){L=R=360;Tp=B=449.5}
@@ -746,7 +686,7 @@ function runIntro(){
     var v=Walker.view;v.dpr=dpr;v.k=k;v.ox=(vw-Walker.W*k)/2;v.oy=(vh-Walker.H*k)/2;last=-1;
   }
   size();
-  function render(){var f=Math.floor(P.f);if(f===last)return;last=f;try{Walker.draw(f)}catch(e){window.__err=String(e&&e.stack||e)}}
+  function render(){var f=Math.floor(P.f*2)/2;if(f===last)return;last=f;try{Walker.draw(f)}catch(e){window.__err=String(e&&e.stack||e)}}
   addEventListener("resize",function(){if(!intro)return;size();render()});
   var tl=gsap.timeline({paused:true});
   tl.to(P,{f:239,duration:8.6,ease:"none"},0);
@@ -805,7 +745,7 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){mea
 
 /* ---------- project hover preview ---------- */
 var PEEKC=[["#0a0a0a","#ffffff","none"],["#1f3bff","#ffffff","none"],["#c4c4be","#0a0a0a","none"],["#efefec","#0a0a0a","none"]];
-var PEEKIMG={1:["img/t/milo-booth.jpg","img/t/stage-dance.jpg","img/t/cheers.jpg","img/t/tee-back.jpg","img/t/aerial-crowd.jpg","img/t/heat-gun.jpg"]};window.addEventListener("load",function(){setTimeout(function(){PEEKIMG[1].forEach(function(u){var im=new Image();im.src=u})},document.getElementById("intro")?10500:1800)});
+var PEEKIMG={1:["img/t/milo-booth.jpg?v=7dbfbf2a","img/t/stage-dance.jpg?v=24a968fe","img/t/cheers.jpg?v=bb750a7a","img/t/tee-back.jpg?v=4dc71559","img/t/aerial-crowd.jpg?v=13ff620c","img/t/heat-gun.jpg?v=69cb9ffb"]};window.addEventListener("load",function(){setTimeout(function(){PEEKIMG[1].forEach(function(u){var im=new Image();im.src=u})},document.getElementById("intro")?10500:1800)});
 var peekPh=null,peekT=0,peekK=0;
 var peek=$("#peek"),peekTxt=$("#peekTxt"),peekNo=$("#peekNo"),tx=0,ty=0,cx=0,cy=0,raf=0,inBoard=false;
 function follow(){
@@ -968,8 +908,8 @@ if(G){
 
 /* ---------- hero image trail: images pop up along the cursor ---------- */
 /* remix: ASICS + MILO + apparel, interleaved and reshuffled on every visit */
-var T_A=[["img/asics-tr-320.jpg",1.5],["img/asics-tr-51.jpg",.667],["img/asics-tr-264.jpg",.667],["img/asics-tr-128.jpg",.667],["img/asics-tr-29.jpg",.667],["img/asics-tr-35.jpg",.667],["img/asics-tr-297.jpg",.667],["img/asics-tr-360.jpg",.667],["img/asics-tr-86.jpg",.667],["img/asics-tr-439.jpg",.8],["img/asics-tr-233.jpg",.667],["img/asics-tr-90.jpg",.667],["img/asics-tr-185.jpg",.667],["img/asics-tr-220.jpg",.667]];
-var T_B=[["img/t/street-run.jpg",.8],["img/t/group.jpg",1.5],["img/t/three-run.jpg",.667],["img/t/milo-booth.jpg",.8],["img/t/aerial-crowd.jpg",.667],["img/t/peace-run.jpg",.8],["img/t/thumbs.jpg",.667],["img/t/selfie.jpg",1.43],["img/t/cheers.jpg",.667],["img/t/stage-dance.jpg",.667],["img/t/motorbike.jpg",.667],["img/t/heat-gun.jpg",.667],["img/t/bandana.jpg",.8],["img/t/cap-worn.jpg",.75],["img/t/tee-model.jpg",.75],["img/t/ls-back.jpg",1],["img/t/night-run.jpg",.8]];
+var T_A=[["img/asics-tr-320.jpg?v=74009834",1.5],["img/asics-tr-51.jpg?v=44f48798",.667],["img/asics-tr-264.jpg?v=2763c540",.667],["img/asics-tr-128.jpg?v=7ab7f02d",.667],["img/asics-tr-29.jpg?v=782df11c",.667],["img/asics-tr-35.jpg?v=1c23529e",.667],["img/asics-tr-297.jpg?v=ba13794c",.667],["img/asics-tr-360.jpg?v=bb2949ab",.667],["img/asics-tr-86.jpg?v=1174a69f",.667],["img/asics-tr-439.jpg?v=fa80c8f2",.8],["img/asics-tr-233.jpg?v=8a8392f4",.667],["img/asics-tr-90.jpg?v=9e8f4a51",.667],["img/asics-tr-185.jpg?v=1ceff36c",.667],["img/asics-tr-220.jpg?v=63a7dd57",.667]];
+var T_B=[["img/t/street-run.jpg?v=83950e4b",.8],["img/t/group.jpg?v=86999c8a",1.5],["img/t/three-run.jpg?v=28287d29",.667],["img/t/milo-booth.jpg?v=7dbfbf2a",.8],["img/t/aerial-crowd.jpg?v=13ff620c",.667],["img/t/peace-run.jpg?v=bad7f10d",.8],["img/t/thumbs.jpg?v=b9d65149",.667],["img/t/selfie.jpg?v=1236ac4e",1.43],["img/t/cheers.jpg?v=bb750a7a",.667],["img/t/stage-dance.jpg?v=24a968fe",.667],["img/t/motorbike.jpg?v=deab9506",.667],["img/t/heat-gun.jpg?v=69cb9ffb",.667],["img/t/bandana.jpg?v=26ba8038",.8],["img/t/cap-worn.jpg?v=e9f01482",.75],["img/t/tee-model.jpg?v=59cee283",.75],["img/t/ls-back.jpg?v=fcec844f",1],["img/t/night-run.jpg?v=f8de93d8",.8]];
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 var TRAIL_IMAGES=(function(){var A=shuf(T_A),B=shuf(T_B),o=[],i=0;while(i<A.length||i<B.length){if(A[i])o.push(A[i]);if(B[i])o.push(B[i]);i++}return o})(); /* [src, width/height] */
 var __warmed=false;function warmTrail(){if(__warmed)return;__warmed=true;TRAIL_IMAGES.forEach(function(t,i){setTimeout(function(){var im=new Image();im.src=t[0]},i*90)})}
