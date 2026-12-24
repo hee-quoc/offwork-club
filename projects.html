@@ -557,14 +557,14 @@ function runIntro(){
   runEl.style.opacity=0;
   var cv=$("#inCv"),P={f:8},last=-1,started=false;
   var Walker=(function(){
-  const W=720, H=900, FPS=24, FRAMES=159, OUT=150;               // 10 s loop
+  const W=720, H=900, FPS=24, FRAMES=240;               // 10 s loop
   const COLS=45, ROWS=60, CELL=10.667;                  // dot grid
   const X0=(720-COLS*CELL)/2, Y0=771-ROWS*CELL;                       // grid origin (px)
   const PIVOT=[360,451];                              // group scale pivot
   const C={ bg:"#0203F3", dot:"#39FF14", grid:"rgba(70,255,40,.8)",
             line:"rgb(126,113,199)", mark:"#925AFF", text:"#F0F0E8" };
   const GLYPH='mix';   // mix | dot | ramp | hash | binary | code | offwork
-  const SEQ=['ramp','binary','offwork','hash','code'], SEG=24;     // styles sweep top-to-bottom, one every ~1.4 s
+  const SEQ=['ramp','binary','offwork','hash','code'], SEG=34;     // styles sweep top-to-bottom, one every ~1.4 s
   const RAMP='.:-=+*#%@@', CODE='{}[]<>/\\|=+*;:', GLYPH_FONT='700 11.5px Hel, "Helvetica Neue", Helvetica, Arial, sans-serif';
   const DOT_R=4.8, MARK=20, LINE_W=1.4;
   const FONT='700 44px Hel, "Helvetica Neue", Helvetica, Arial, sans-serif', TXT_KX=1, MAN_KX=1, CAP=31.7;
@@ -586,7 +586,7 @@ function runIntro(){
   const WALK=[];
   const MORPH=[];
   const RUNNER=[];
-  const T0=46, T1=90, W0=0.49714;
+  const T0=70, T1=114, W0=0.49714;
   const sets=[WALK,MORPH,RUNNER], cache=[[],[],[]];
   const wAt=f=>sm((f-T0)/(T1-T0));                     // 0 walk .. 1 run
   function decode(k,i){
@@ -605,7 +605,7 @@ function runIntro(){
     return decode(2,mod(h-T1*2,RUNNER.length));
   }
   /* counter: distance covered, 0 -> 100. Walking is slow, running is fast, 100 lands at f230 */
-  const SPEED_W=1, SPEED_R=3, END_F=OUT-1, _D=[0];
+  const SPEED_W=1, SPEED_R=3, END_F=230, _D=[0];
   for(let f=1;f<FRAMES;f++)_D[f]=_D[f-1]+(f>=POSE_PHASE0?lerp(SPEED_W,SPEED_R,wAt(f)):0);
   const progressAt=f=>Math.round(100*Math.min(1,_D[f]/_D[END_F]));
   
@@ -616,7 +616,7 @@ function runIntro(){
   function scaleAt(f){
     if(f<INTRO_START) return 0;
     if(f<INTRO_START+INTRO_S.length) return INTRO_S[f-INTRO_START];
-    if(f>=OUT) return OUTRO_S[f-OUT]; return 1;
+    if(f>=231) return OUTRO_S[f-231]; return 1;
   }
   const pad=(n,w=2)=>String(n).padStart(w,'0');
   function label(txt,cx,cy,rot,len,thick,kx){           // text centred on cap-height
@@ -670,7 +670,7 @@ function runIntro(){
     for(const x of [L,R])for(const y of [Tp,B])ctx.fillRect(x-MARK/2,y-MARK/2,MARK,MARK);
     // labels (length scales with the group, thickness snaps in faster)
     if(f>=INTRO_START){
-      const out=f>=OUT, len=Math.max(.05,s), th=out?s:Math.min(1,.3+(f-INTRO_START)*.1), thR=out?s:Math.min(1,.12+(f-INTRO_START)*.1);
+      const out=f>=231, len=Math.max(.05,s), th=out?s:Math.min(1,.3+(f-INTRO_START)*.1), thR=out?s:Math.min(1,.12+(f-INTRO_START)*.1);
       const cx=(L+R)/2, cyb=(Tp+B)/2, k=s||1;
       const ss=Math.floor(f/24), ff=f%24;
       label('OFFWORK',cx,Tp-40.5*k,0,len,th,TXT_KX);
@@ -692,9 +692,9 @@ function runIntro(){
   function render(){var f=Math.floor(P.f*2)/2;if(f===last)return;last=f;try{Walker.draw(f)}catch(e){window.__err=String(e&&e.stack||e)}}
   addEventListener("resize",function(){if(!intro)return;size();render()});
   var tl=gsap.timeline({paused:true});
-  tl.to(P,{f:158,duration:5.58,ease:"none"},0);
-  tl.add(function(){runEl.style.opacity=""},5.43);
-  tl.to(intro,{yPercent:-100,duration:.9,ease:"expo.inOut"},5.48);
+  tl.to(P,{f:239,duration:5.6,ease:"none"},0);
+  tl.add(function(){runEl.style.opacity=""},5.45);
+  tl.to(intro,{yPercent:-100,duration:.9,ease:"expo.inOut"},5.5);
   tl.add(heroIn,"-=.55");
   tl.add(function(){gsap.ticker.remove(render);finishIntro()});
   gsap.ticker.add(render);
