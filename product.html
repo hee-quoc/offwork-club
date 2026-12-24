@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script>try{sessionStorage.setItem("ow-intro","1")}catch(e){}</script>
+<head><script>window.__skipIntro=1</script><link rel="preload" href="fonts/hel-bold.woff2" as="font" type="font/woff2" crossorigin>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Product — OFFWORK Saigon</title>
@@ -50,7 +50,7 @@ setTimeout(function(){try{var i=document.getElementById("intro");if(i&&i.parentN
 
 <!-- INTRO: walker grid (dot-matrix walker -> runner), curtain lift -->
 <style>
-@font-face{font-family:"Hel";font-weight:700;font-display:block;src:url(fonts/hel-bold.otf) format("opentype")}
+@font-face{font-family:"Hel";font-weight:700;font-display:swap;src:url(fonts/hel-bold.woff2) format("woff2"),url(fonts/hel-bold.otf) format("opentype")}
 #intro{position:fixed;inset:0;z-index:100;background:#0203F3;will-change:transform}
 #intro canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 </style>
@@ -146,7 +146,7 @@ header.top{position:absolute;inset:0 0 auto 0;z-index:40;padding-top:var(--pad);
     <li><a href="apparel.html" style="--i:2"><small>02</small><span data-i18n="nav_apparel">Apparel</span></a></li>
     <li><a href="contact.html" style="--i:3"><small>03</small><span data-i18n="nav_contact">Contact</span></a></li>
   </ul>
-  <div class="mph" aria-hidden="true"><img src="img/street-run.jpg" alt=""><img src="img/milo-booth.jpg" alt=""><img src="img/tee-back.jpg" alt=""><img src="img/group.jpg" alt=""></div>
+  <div class="mph" aria-hidden="true"><img src="img/street-run.jpg" alt="" loading="lazy" decoding="async"><img src="img/milo-booth.jpg" alt="" loading="lazy" decoding="async"><img src="img/tee-back.jpg" alt="" loading="lazy" decoding="async"><img src="img/group.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="mfoot">
     <ul><li><a class="link-line" href="https://www.instagram.com/offworkrunclub.saigon/" target="_blank" rel="noreferrer">Instagram</a></li><li><a class="link-line" href="https://www.tiktok.com/@offworkrunclub.saigon?lang=vi-VN" target="_blank" rel="noreferrer">TikTok</a></li></ul>
     <div class="mlang" role="group" aria-label="Language"><button id="mEN" aria-pressed="true">EN</button> / <button id="mVI" aria-pressed="false">VI</button></div>
@@ -410,10 +410,10 @@ footer .base{display:flex;justify-content:space-between;margin-top:var(--pad)}
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/motion@11.18.2/dist/motion.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/motion.min.js"></script>
 <script>
 (function(){
 "use strict";
@@ -424,7 +424,7 @@ var G=!!(window.gsap&&window.ScrollTrigger)&&!reduce, M=(window.Motion&&!reduce)
 var MUTED="#cfcfca",INK="#0a0a0a",trigs=[],built=false;
 if(G){gsap.registerPlugin(ScrollTrigger);gsap.ticker.lagSmoothing(0)}
 if(G&&window.Lenis){
-  lenis=new Lenis({lerp:.09,wheelMultiplier:1});
+  lenis=new Lenis({lerp:.06,wheelMultiplier:1});
   lenis.on("scroll",ScrollTrigger.update);
   gsap.ticker.add(function(t){lenis.raf(t*1000)});
 }
@@ -455,7 +455,7 @@ function buildScroll(){
   $$("[data-split]").forEach(function(el){
     if(el.hasAttribute("data-hero")||el._in)return;
     var wi=$$(".wi",el);
-    trigs.push(ScrollTrigger.create({trigger:el,start:"top 90%",once:true,onEnter:function(){el._in=true;gsap.to(wi,{yPercent:0,duration:1.2,ease:"expo.out",stagger:.05})}}));
+    trigs.push(ScrollTrigger.create({trigger:el,start:"top 90%",once:true,onEnter:function(){el._in=true;gsap.to(wi,{yPercent:0,duration:2.1,ease:"power3.out",stagger:.1})}}));
   });
   $$("[data-fill]").forEach(function(el){
     var tw=gsap.to($$(".wi",el),{color:INK,ease:"none",stagger:.15,scrollTrigger:{trigger:el,start:"top 82%",end:"bottom 52%",scrub:true}});
@@ -563,7 +563,7 @@ function startReveal(){
     en.forEach(function(x){
       if(!x.isIntersecting)return;io.unobserve(x.target);
       var d=(n++%3)*110; /* footfall cadence */
-      x.target.animate([{opacity:0,translate:"0 2.5rem"},{opacity:1,translate:"0 0"}],{duration:1100,delay:d,easing:"cubic-bezier(.22,1,.36,1)",fill:"forwards"});
+      x.target.animate([{opacity:0,translate:"0 4rem"},{opacity:1,translate:"0 0"}],{duration:1900,delay:d*1.6,easing:"cubic-bezier(.25,.8,.25,1)",fill:"forwards"});
       x.target.classList.remove("rv-init");x.target.style.opacity=1;
     });
   },{rootMargin:"0px 0px -8% 0px"});
@@ -572,21 +572,22 @@ function startReveal(){
 
 /* ---------- intro: GSAP timeline, negative-split counter, curtain lift ---------- */
 var intro=$("#intro"),seen=false,heroEl=$(".hero .display"),runEl=$("#runner");
-try{seen=sessionStorage.getItem("ow-intro")==="1"}catch(e){}
+seen=!!window.__skipIntro;
 function pace(t){return t<.5?.4*(t/.5):.4+.6*Math.pow((t-.5)/.5,1.6)}
 function heroIn(){
   if(!heroEl||heroEl._in)return;heroEl._in=true;
   if(!G)return;
-  gsap.to($$(".wi",heroEl),{yPercent:0,duration:1.5,ease:"expo.out",stagger:.045});
-  gsap.fromTo(".hero .foot",{opacity:0},{opacity:1,duration:1,delay:.9});
+  gsap.to($$(".wi",heroEl),{yPercent:0,duration:2.4,ease:"power3.out",stagger:.09});
+  gsap.fromTo(".hero .foot",{opacity:0},{opacity:1,duration:1.6,delay:1.4});
 }
 function finishIntro(){
   if(intro){intro.remove();intro=null}
+  if(window.__warmTrail)setTimeout(window.__warmTrail,400);
   html.style.overflow="";if(lenis)lenis.start();
   layout();odo();startReveal();heroIn();
   if(G){buildScroll();ScrollTrigger.refresh()}
   /* safety net: whatever happened above, the hero must end up visible */
-  setTimeout(function(){if(!heroEl||!G)return;gsap.set($$(".wi",heroEl),{yPercent:0});gsap.set(".hero .foot",{opacity:1})},5000);
+  setTimeout(function(){if(!heroEl||!G)return;gsap.set($$(".wi",heroEl),{yPercent:0});gsap.set(".hero .foot",{opacity:1})},8000);
 }
 function runIntro(){
   html.style.overflow="hidden";if(lenis)lenis.stop();
@@ -797,7 +798,7 @@ function runIntro(){
   tl.add(function(){runEl.style.opacity=""},8.45);
   tl.to(intro,{yPercent:-100,duration:.9,ease:"expo.inOut"},8.5);
   tl.add(heroIn,"-=.55");
-  tl.add(function(){gsap.ticker.remove(render);try{sessionStorage.setItem("ow-intro","1")}catch(e){}finishIntro()});
+  tl.add(function(){gsap.ticker.remove(render);finishIntro()});
   gsap.ticker.add(render);
   window.__ow={tl:tl,draw:render};
   intro.addEventListener("click",function(){tl.timeScale(6)});
@@ -849,7 +850,7 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){mea
 
 /* ---------- project hover preview ---------- */
 var PEEKC=[["#0a0a0a","#ffffff","none"],["#1f3bff","#ffffff","none"],["#c4c4be","#0a0a0a","none"],["#efefec","#0a0a0a","none"]];
-var PEEKIMG={1:["img/milo-booth.jpg","img/stage-dance.jpg","img/cheers.jpg","img/tee-back.jpg","img/aerial-crowd.jpg","img/heat-gun.jpg"]};PEEKIMG[1].forEach(function(u){var im=new Image();im.src=u});
+var PEEKIMG={1:["img/t/milo-booth.jpg","img/t/stage-dance.jpg","img/t/cheers.jpg","img/t/tee-back.jpg","img/t/aerial-crowd.jpg","img/t/heat-gun.jpg"]};window.addEventListener("load",function(){setTimeout(function(){PEEKIMG[1].forEach(function(u){var im=new Image();im.src=u})},document.getElementById("intro")?10500:1800)});
 var peekPh=null,peekT=0,peekK=0;
 var peek=$("#peek"),peekTxt=$("#peekTxt"),peekNo=$("#peekNo"),tx=0,ty=0,cx=0,cy=0,raf=0,inBoard=false;
 function follow(){
@@ -895,11 +896,11 @@ if(G){
   $$(".card .ph").forEach(function(ph){
     gsap.fromTo(ph,{yPercent:-6},{yPercent:6,ease:"none",scrollTrigger:{trigger:ph.parentNode,start:"top bottom",end:"bottom top",scrub:true}});
   });
-  if($("#rail"))gsap.from($$(".card"),{y:90,opacity:0,duration:1.3,ease:"expo.out",stagger:.1,clearProps:"transform,opacity",scrollTrigger:{trigger:"#rail",start:"top 88%",once:true}});
-  if($("#board"))gsap.from($$("#board > li"),{y:50,opacity:0,duration:1.1,ease:"expo.out",stagger:.08,clearProps:"transform,opacity",scrollTrigger:{trigger:"#board",start:"top 88%",once:true}});
-  if($(".pgrid"))ScrollTrigger.batch($$(".pgrid .card"),{start:"top 92%",once:true,onEnter:function(b){gsap.fromTo(b,{y:70,opacity:0},{y:0,opacity:1,duration:1.2,ease:"expo.out",stagger:.09,clearProps:"transform,opacity"})}});
+  if($("#rail"))gsap.from($$(".card"),{y:110,opacity:0,duration:2.1,ease:"power3.out",stagger:.17,clearProps:"transform,opacity",scrollTrigger:{trigger:"#rail",start:"top 88%",once:true}});
+  if($("#board"))gsap.from($$("#board > li"),{y:70,opacity:0,duration:1.8,ease:"power3.out",stagger:.14,clearProps:"transform,opacity",scrollTrigger:{trigger:"#board",start:"top 88%",once:true}});
+  if($(".pgrid"))ScrollTrigger.batch($$(".pgrid .card"),{start:"top 92%",once:true,onEnter:function(b){gsap.fromTo(b,{y:70,opacity:0},{y:0,opacity:1,duration:2,ease:"power3.out",stagger:.16,clearProps:"transform,opacity"})}});
   var wd=$("#word");
-  gsap.fromTo(wd,{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.5,ease:"expo.inOut",scrollTrigger:{trigger:"main#top",start:"bottom 88%",once:true}});
+  gsap.fromTo(wd,{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:2.3,ease:"power3.inOut",scrollTrigger:{trigger:"main#top",start:"bottom 88%",once:true}});
 }
 
 
@@ -1013,10 +1014,11 @@ if(G){
 /* ---------- hero image trail: images pop up along the cursor ---------- */
 /* remix: ASICS + MILO + apparel, interleaved and reshuffled on every visit */
 var T_A=[["img/asics-tr-320.jpg",1.5],["img/asics-tr-51.jpg",.667],["img/asics-tr-264.jpg",.667],["img/asics-tr-128.jpg",.667],["img/asics-tr-29.jpg",.667],["img/asics-tr-35.jpg",.667],["img/asics-tr-297.jpg",.667],["img/asics-tr-360.jpg",.667],["img/asics-tr-86.jpg",.667],["img/asics-tr-439.jpg",.8],["img/asics-tr-233.jpg",.667],["img/asics-tr-90.jpg",.667],["img/asics-tr-185.jpg",.667],["img/asics-tr-220.jpg",.667]];
-var T_B=[["img/street-run.jpg",.8],["img/group.jpg",1.5],["img/three-run.jpg",.667],["img/milo-booth.jpg",.8],["img/aerial-crowd.jpg",.667],["img/peace-run.jpg",.8],["img/thumbs.jpg",.667],["img/selfie.jpg",1.43],["img/cheers.jpg",.667],["img/stage-dance.jpg",.667],["img/motorbike.jpg",.667],["img/heat-gun.jpg",.667],["img/bandana.jpg",.8],["img/cap-worn.jpg",.75],["img/tee-model.jpg",.75],["img/ls-back.jpg",1],["img/night-run.jpg",.8]];
+var T_B=[["img/t/street-run.jpg",.8],["img/t/group.jpg",1.5],["img/t/three-run.jpg",.667],["img/t/milo-booth.jpg",.8],["img/t/aerial-crowd.jpg",.667],["img/t/peace-run.jpg",.8],["img/t/thumbs.jpg",.667],["img/t/selfie.jpg",1.43],["img/t/cheers.jpg",.667],["img/t/stage-dance.jpg",.667],["img/t/motorbike.jpg",.667],["img/t/heat-gun.jpg",.667],["img/t/bandana.jpg",.8],["img/t/cap-worn.jpg",.75],["img/t/tee-model.jpg",.75],["img/t/ls-back.jpg",1],["img/t/night-run.jpg",.8]];
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
 var TRAIL_IMAGES=(function(){var A=shuf(T_A),B=shuf(T_B),o=[],i=0;while(i<A.length||i<B.length){if(A[i])o.push(A[i]);if(B[i])o.push(B[i]);i++}return o})(); /* [src, width/height] */
-TRAIL_IMAGES.forEach(function(t,i){setTimeout(function(){var im=new Image();im.src=t[0]},i<8?0:400+i*120)});
+var __warmed=false;function warmTrail(){if(__warmed)return;__warmed=true;TRAIL_IMAGES.forEach(function(t,i){setTimeout(function(){var im=new Image();im.src=t[0]},i*90)})}
+if(document.getElementById("intro")){window.__warmTrail=warmTrail}else{setTimeout(warmTrail,900)}
 (function(){
   var trail=$("#trail"),hero=$(".hero");
   if(!G||!trail||!matchMedia("(hover:hover)").matches)return;
@@ -1121,7 +1123,7 @@ $("#menu .mlinks").addEventListener("pointerleave",function(){$$("#menu .mph img
 document.addEventListener("click",function(e){
   var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||!lenis)return;
   var id=a.getAttribute("href"),t=id==="#top"?0:$(id);if(t==null)return;
-  e.preventDefault();lenis.scrollTo(t,{duration:1.5,easing:function(x){return 1-Math.pow(1-x,4)}});
+  e.preventDefault();lenis.scrollTo(t,{duration:2.2,easing:function(x){return 1-Math.pow(1-x,4)}});
 });
 })();
 </script>
